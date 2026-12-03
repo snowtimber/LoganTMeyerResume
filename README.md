@@ -1,4 +1,4 @@
-# LoganTMeyerResume
+# Logan's resume
 Hey all, here is my attempt at Forrest Brazeal's #CloudResumeChallenge:
 
 Here are the challenge requirements from his blogpost at: https://forrestbrazeal.com/2020/04/23/the-cloud-resume-challenge/
